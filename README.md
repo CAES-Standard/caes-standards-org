@@ -215,7 +215,7 @@ The CAES Working Group designates one reference implementation per version.
 Keon Systems — Governed Execution
 https://keon.systems
 
-Reference designation does not imply commercial endorsement.
+This is a designation in the v0.2.0 public review draft, not a conformance result, certification, or commercial endorsement.
 Other implementations may independently conform.
 
 ---
