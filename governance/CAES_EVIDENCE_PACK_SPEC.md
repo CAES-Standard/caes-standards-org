@@ -6,6 +6,8 @@
 **Requirement:** CAES-PAK-01
 **Category:** Normative Artifact Specification
 
+**Draft interoperability note (non-normative):** This annex is draft text, not a successful interoperability result. A versioned clarification of the index and signed-manifest preimages, and independently established authorization trust, are needed before relying on it as an interoperable verification recipe.
+
 This document is the Evidence Pack annex cited by the CAES v0.2.0 public draft. A Level 1 claim does not require a pack. A Level 2 or Level 3 claim MUST conform to this version. A pack that says it is v0.1.1, or that omits `pack_spec_version`, does not satisfy CAES-PAK-01.
 
 ---
